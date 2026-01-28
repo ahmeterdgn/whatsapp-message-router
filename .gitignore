@@ -1,0 +1,22 @@
+# Dependencies
+/vendor/
+
+# Environment
+.env
+
+# Storage
+/storage/logs/*
+!/storage/logs/.gitkeep
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Cache
+*.cache
