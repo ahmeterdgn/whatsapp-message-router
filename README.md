@@ -455,4 +455,4 @@ wp-otomasyon/
 
 ## License
 
-This project is under proprietary license.
+This project is licensed under the [MIT License](LICENSE).
